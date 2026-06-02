@@ -10,7 +10,7 @@ using namespace std;
 // Variabel Global untuk menyimpan data
 vector<int> dataUtama;
 vector<int> dataTerurut;
-
+ 
 // ==================== MODUL UTILITY / PEMBANTU ====================
 void cetakArray(const vector<int>& arr) {
     for (int x : arr) {
@@ -24,7 +24,7 @@ void inputManual() {
     int n;
     cout << "Masukkan jumlah data: ";
     cin >> n;
-    dataUtama.clear();
+    dataUtama.clear() ;
     for (int i = 0; i < n; i++) {
         int nilai;
         cout << "Data ke-" << i + 1 << ": ";
