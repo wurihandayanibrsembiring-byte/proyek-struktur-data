@@ -4,7 +4,7 @@
 #include <chrono>
 #include <fstream>
 #include <cstdlib>
-
+ 
 using namespace std;
 
 // Variabel Global untuk menyimpan data
